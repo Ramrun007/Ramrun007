@@ -69,7 +69,7 @@
 
 ###
 
-<p data-importer="text" align="left">smol about me:<br><br>- I study engineering<br>- Im a math/ physics guy<br>- I love software stuff, but only as a hobby<br><br>Everything else important is on my stawpage :P</p>
+<p data-importer="text" align="left">smol about me:<br><br>- I study engineering<br>- Im a math/ physics guy<br>- I love software stuff, but only as a hobby<br><br>Everything else important is on my [stawpage](https://ramrun.straw.page) :P</p>
 
 ###
 
