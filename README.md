@@ -1,5 +1,5 @@
 <div data-importer="image" align="center">
-  <img data-importer="image" height="300" src="https://media.discordapp.net/attachments/1457535248303652961/1544761344404754593/Ramrun_Sticker_16b.png?ex=6b329c9c&is=6b314b1c&hm=8cfaecafa5f50fc5722f147a7684874b2b88cbbdf794e094bef156802f724706&format=webp&quality=lossless"  />
+  <img data-importer="image" height="300" src="https://github.com/Ramrun007/Ramrun007/blob/main/.github/workflows/Ramrun%20Sticker%2016.png?raw=true"  />
 </div>
 
 ###
@@ -8,7 +8,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://media.discordapp.net/attachments/1457535248303652961/1462954899963773074/Ramrun_Artwork_10.png?ex=6b324aac&is=6b30f92c&hm=8425dac6e26bf7d723f8071734a864d584044da23f9a3270cc91d69c2d0cff9d&format=webp&quality=lossless&width=1460&height=1536"  />
+<img data-importer="image" align="right" height="150" src="https://github.com/Ramrun007/Ramrun007/blob/main/.github/workflows/Ramrun%20Artwork%2010.png?raw=true"  />
 
 ###
 
@@ -41,7 +41,7 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="30" alt="blender logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-plain.svg" height="30" alt="gimp logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" height="30" alt="gimp logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/filezilla/filezilla-plain.svg" height="30" alt="filezilla logo"  />
 </div>
@@ -69,18 +69,14 @@
 
 ###
 
-<p data-importer="text" align="left">smol about me:<br><br>- I study engineering<br>- Im a math/ physics guy<br>- I love software stuff, but only as a hobby<br><br>Everything else important is on my stawpage :P</p>
+<p data-importer="text" align="left">smol about me:</p>
 
 ###
-
-<br clear="both">
 
 <img data-importer="snake" src="https://raw.githubusercontent.com/ramrun007/ramrun007/snake-output/snake.svg" alt="Snake animation" />
 
 ###
 
-<div data-importer="profile-views" align="right">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=ramrun007.ramrun007&"  />
-</div>
+<img data-importer="profile-views" align="right" src="https://visitor-badge.laobi.icu/badge?page_id=ramrun007.ramrun007&left_text=undefined"  />
 
 ###
